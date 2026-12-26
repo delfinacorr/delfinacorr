@@ -1,13 +1,13 @@
-<img src="./assets/hero-banner.svg" alt="DELFINA.EXE — Creative Coding Laboratory" width="100%" />
+<img src="./assets/hero-banner.svg?v=scan1" alt="DELFINA.EXE — Creative Coding Laboratory" width="100%" />
 
 <br />
 
-<img src="./assets/ascii-portrait.gif" alt="DELFINA.EXE — Animated Monochrome ASCII Self-Portrait" width="100%" />
+<img src="./assets/ascii-portrait.gif?v=scan1" alt="DELFINA.EXE — Animated Monochrome ASCII Self-Portrait" width="100%" />
 
 <details>
   <summary><sub><code>[ VIEW ORIGINAL STATIC ASCII PORTRAIT ]</code></sub></summary>
   <br />
-  <img src="./assets/ascii-portrait.png" alt="Monochrome ASCII Self-Portrait — Original Static Artwork" width="92%" />
+  <img src="./assets/ascii-portrait.png?v=scan1" alt="Monochrome ASCII Self-Portrait — Original Static Artwork" width="92%" />
   <br />
   <sub><em>Original monochrome ASCII self-portrait · 220 × 92 character grid · 7,524 luminance-mapped glyphs</em></sub>
 </details>
