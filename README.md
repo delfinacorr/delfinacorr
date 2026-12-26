@@ -1,3 +1,19 @@
+<img src="./assets/hero-banner.svg" alt="DELFINA.EXE — Creative Coding Laboratory" width="100%" />
+
+<br />
+
+<img src="./assets/ascii-portrait.gif" alt="DELFINA.EXE — Animated Monochrome ASCII Self-Portrait" width="100%" />
+
+<details>
+  <summary><sub><code>[ VIEW ORIGINAL STATIC ASCII PORTRAIT ]</code></sub></summary>
+  <br />
+  <img src="./assets/ascii-portrait.png" alt="Monochrome ASCII Self-Portrait — Original Static Artwork" width="92%" />
+  <br />
+  <sub><em>Original monochrome ASCII self-portrait · 220 × 92 character grid · 7,524 luminance-mapped glyphs</em></sub>
+</details>
+
+<br />
+
  <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7AC6,50:B28DFF,100:00E0FF&height=260&section=header&text=Hi,There%20!%20I'm%0ADelfina%20Corradini&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Systems%20Engineering%20👩‍💻&descSize=20&descAlignY=55" /></p>
 <h3 align="center"><i>La magia está en el trabajo constante y en la pasión por lo que hacemos ✨</i></h3>
 
