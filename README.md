@@ -76,10 +76,7 @@
   <img src="./assets/github-year.svg" alt="591 contributions in the last year on GitHub, 2-day current streak" width="880" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=delfinacorr&show_icons=true&theme=rose&rank_icon=github&border_radius=10" height="170" alt="Estadísticas generales" />
-  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=delfinacorr&layout=compact&title_color=70161e&text_color=70161e&icon_color=70161e&bg_color=f3e1d3&border_color=f3e1d3&border_radius=10&langs_count=6" height="170" alt="Idiomas principales" />
-</p>
+
 
 
 
