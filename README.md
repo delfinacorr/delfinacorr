@@ -71,18 +71,7 @@
 
 ---
 
-## 🌐 Connect with me
-<p align="center">
-  <a href="https://www.linkedin.com/in/delfina-corradini-668795224">
-    <img src="https://img.shields.io/badge/LinkedIn-delfina--corradini-FF7AC6?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://x.com/Delfiicorradini">
-    <img src="https://img.shields.io/badge/@Delfiicorradini-7D5FFF?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=delfinacorradini073@gmail.com">
-    <img src="https://img.shields.io/badge/delfinacorradini073@gmail.com-5DE6DE?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+
 
 
 <h2 align="center">📈 Mi viaje en GitHub</h2>
