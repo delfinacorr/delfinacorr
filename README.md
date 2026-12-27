@@ -1,4 +1,4 @@
-<img src="./assets/ascii-portrait.gif?v=still2" alt="DELFINA.EXE — Animated Monochrome ASCII Self-Portrait" width="100%" />
+<img src="./assets/ascii-portrait.gif?v=still6" alt="DELFINA.EXE — Animated Monochrome ASCII Self-Portrait" width="100%" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/delfina-corradini-668795224">
