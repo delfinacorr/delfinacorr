@@ -13,59 +13,6 @@
 </p>
 
 
----
-## 🛠 Tech Stack
-
-### ✨ Languages
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-FF7AC6?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-7D5FFF?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-5DE6DE?style=for-the-badge&logo=python&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Java-FFB703?style=for-the-badge&logo=java&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C-6C63FF?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%23-B28DFF?style=for-the-badge&logo=csharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-FFD166?style=for-the-badge&logo=php&logoColor=black"/>
-</p>
-
----
-
-### 🎨 Frontend
-<p align="center">
-  <img src="https://img.shields.io/badge/React-5DE6DE?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind-7D5FFF?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-FF7AC6?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-FFB703?style=for-the-badge&logo=css3&logoColor=black"/>
-</p>
-
----
-
-### ⚙️ Backend & Database
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-5DE6DE?style=for-the-badge&logo=nodedotjs&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MySQL-7D5FFF?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Oracle_APEX-FF7AC6?style=for-the-badge"/>
-</p>
-
----
-
-### ⛓️ Blockchain
-<p align="center">
-  <img src="https://img.shields.io/badge/Stellar-7D5FFF?style=for-the-badge&logo=stellar&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Soroban-FF7AC6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Rust-5DE6DE?style=for-the-badge&logo=rust&logoColor=black"/>
-</p>
-
----
-
-### 🧰 Tools
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-FF7AC6?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-7D5FFF?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-5DE6DE?style=for-the-badge&logo=visualstudiocode&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Linux-FFB703?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
-
----
 
 
 
