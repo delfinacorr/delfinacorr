@@ -1,13 +1,5 @@
 <img src="./assets/ascii-portrait.gif?v=still2" alt="DELFINA.EXE — Animated Monochrome ASCII Self-Portrait" width="100%" />
 
-<details>
-  <summary><sub><code>[ VIEW ORIGINAL STATIC ASCII PORTRAIT ]</code></sub></summary>
-  <br />
-  <img src="./assets/ascii-portrait.png?v=still2" alt="Monochrome ASCII Self-Portrait — Original Static Artwork" width="92%" />
-  <br />
-  <sub><em>Original monochrome ASCII self-portrait · 220 × 92 character grid · 7,524 luminance-mapped glyphs</em></sub>
-</details>
-
 <br />
 
 ## 🧠 About me
