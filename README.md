@@ -12,11 +12,7 @@
   </a>
 </p>
 
-## 🧠 About me
-- 🎓 5rd-year Systems Engineering student (UAI)
-- 💻 Interested in IT, Web Development, Blockchain
-- 🌊 Open Source contributor (Stellar ecosystem)
-  
+
 ---
 ## 🛠 Tech Stack
 
