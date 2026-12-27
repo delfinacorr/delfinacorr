@@ -20,7 +20,7 @@
 <h2 align="center">📈 Mi viaje en GitHub</h2>
 
 <p align="center">
-  <img src="./assets/github-year.svg" alt="592 contributions in the last year on GitHub, 2-day current streak" width="880" />
+  <img src="./assets/github-year.svg" alt="593 contributions in the last year on GitHub, 2-day current streak" width="880" />
 </p>
 
 
