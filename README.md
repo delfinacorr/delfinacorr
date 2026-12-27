@@ -1,6 +1,16 @@
 <img src="./assets/ascii-portrait.gif?v=still2" alt="DELFINA.EXE — Animated Monochrome ASCII Self-Portrait" width="100%" />
 
-<br />
+<p align="center">
+  <a href="https://www.linkedin.com/in/delfina-corradini-668795224">
+    <img src="./assets/contact-linkedin.svg" alt="LinkedIn" height="46" />
+  </a>
+  <a href="https://x.com/Delfiicorradini">
+    <img src="./assets/contact-x.svg" alt="X @Delfiicorradini" height="46" />
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=delfinacorradini073@gmail.com">
+    <img src="./assets/contact-email.svg" alt="Email" height="46" />
+  </a>
+</p>
 
 ## 🧠 About me
 - 🎓 5rd-year Systems Engineering student (UAI)
