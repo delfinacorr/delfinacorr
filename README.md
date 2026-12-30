@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/name-graph.svg" alt="DELFINA, written with my contribution graph" width="100%" />
+  <img src="./assets/name-graph.svg?v=dark1" alt="DELFINA, written with my contribution graph" width="100%" />
 </p>
 
 <h2 align="center">📈 Mi viaje en GitHub</h2>

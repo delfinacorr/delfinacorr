@@ -32,6 +32,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: delfinacorr
           GRAPH_NAME: DELFINA
+          GRAPH_THEME: dark
         run: node tools/build_name_graph.mjs
 
       - name: Commit chart if it changed

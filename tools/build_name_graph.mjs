@@ -4,7 +4,8 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = path.join(ROOT, 'assets', 'name-graph.svg');
+const THEME = (process.env.GRAPH_THEME || 'dark').toLowerCase();
+const OUT = process.env.GRAPH_OUT || path.join(ROOT, 'assets', 'name-graph.svg');
 const LOGIN = process.env.GITHUB_USER || 'delfinacorr';
 const NAME = (process.env.GRAPH_NAME || 'DELFINA').toUpperCase();
 
@@ -12,9 +13,24 @@ const CELL = 23;
 const PITCH = 28.6;
 const ORIGIN_X = 2;
 const ORIGIN_Y = 6;
-const EMPTY = '#ECEBFA';
-const LETTER = '#4F46E5';
-const LEVELS = ['#ECEBFA', '#C7C9FB', '#8F8DF3', '#6366F1', '#4F46E5'];
+const THEMES = {
+  light: {
+    bg: null,
+    empty: '#ECEBFA',
+    letter: '#4F46E5',
+    levels: ['#ECEBFA', '#C7C9FB', '#8F8DF3', '#6366F1', '#4F46E5'],
+  },
+  dark: {
+    bg: '#0D1117',
+    empty: '#1B1F2B',
+    letter: '#6D66F4',
+    levels: ['#1B1F2B', '#413C9C', '#524DBF', '#5F58D7', '#6D66F4'],
+  },
+};
+const PALETTE = THEMES[THEME] || THEMES.light;
+const EMPTY = PALETTE.empty;
+const LETTER = PALETTE.letter;
+const LEVELS = PALETTE.levels;
 
 const GLYPHS = {
   A: ['01110', '10001', '10001', '11111', '10001', '10001', '10001'],
@@ -164,6 +180,10 @@ function buildSvg(weeks, name) {
     return `<rect class="m" style="--x:${dx.toFixed(1)}px;--y:${dy.toFixed(1)}px;--c:${color};animation-delay:${delay}s" x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" width="${CELL}" height="${CELL}" rx="5" fill="${LETTER}"/>`;
   }).join('');
 
+  const bg = PALETTE.bg
+    ? `<rect width="${width}" height="${height}" fill="${PALETTE.bg}"/>`
+    : '';
+
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="${name}, written with my contribution graph">
   <title>${name}, written with my contribution graph</title>
   <style>
@@ -173,6 +193,7 @@ function buildSvg(weeks, name) {
     @keyframes f{0%,14%{opacity:1}20%,92%{opacity:0}99%,100%{opacity:1}}
     @media (prefers-reduced-motion:reduce){*{animation:none!important}.f{opacity:0}.m{transform:none;fill:${LETTER}}}
   </style>
+  ${bg}
   ${background}
   ${fades}
   ${movers}
