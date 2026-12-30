@@ -16,6 +16,25 @@
   <img src="./assets/name-graph.svg?v=dark1" alt="DELFINA, written with my contribution graph" width="100%" />
 </p>
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://datarelay-stellar.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/datarelay-dark.png"><img src="./assets/projects/datarelay-light.png" width="100%" alt="Sitio de DataRelay"></picture></a>
+
+**[DataRelay](https://datarelay-stellar.vercel.app)**<br>
+Oráculo no-code para Stellar: convierte un número de una página pública en un valor que el contrato puede leer.
+</td>
+<td width="50%" valign="top">
+<a href="https://withsenda.site/es"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/senda-dark.png"><img src="./assets/projects/senda-light.png" width="100%" alt="Sitio de Senda"></picture></a>
+
+**[Senda](https://withsenda.site/es)**<br>
+Agente de WhatsApp que mueve plata entre pesos y USDC sobre Stellar.
+</td>
+</tr>
+</table>
+
+**Built with** TypeScript, React, Next.js, Node.js, Express, PostgreSQL, Rust, Soroban y Stellar.
+
 <h2 align="center">📈 Mi viaje en GitHub</h2>
 
 <p align="center">
